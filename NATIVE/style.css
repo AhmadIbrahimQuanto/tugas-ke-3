@@ -1,0 +1,45 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: rgb(255, 255, 255) ;
+        }
+
+        h2 {
+            text-align: center;
+            color: red;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 20px auto;
+            background-color: white;
+        }
+
+        th, td {
+            padding: 10px 15px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        th {
+            background-color: rgb(94, 255, 185) ;
+            color: red;
+        }
+        
+        td {
+           background-color: rgb(44, 210, 124);
+            color: red; 
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #ddd;
+        }
+    
